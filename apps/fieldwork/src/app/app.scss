@@ -1,0 +1,28 @@
+:host {
+  display: block;
+  min-height: 100%;
+}
+.app-shell {
+  min-height: 100vh;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+}
+header,
+main,
+footer {
+  width: min(calc(100% - 2 * var(--space-4)), var(--layout-content-max));
+  margin-inline: auto;
+  padding-block: var(--space-4);
+}
+.skip-link {
+  position: fixed;
+  inset: var(--space-2) auto auto var(--space-2);
+  z-index: var(--layer-skip-link);
+  padding: var(--space-2);
+  color: var(--color-background);
+  background: var(--color-foreground);
+  transform: translateY(-200%);
+}
+.skip-link:focus {
+  transform: translateY(0);
+}

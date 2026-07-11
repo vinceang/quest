@@ -1,0 +1,9 @@
+{
+  "name": "afterlight-tokens",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "libs/afterlight/tokens/src",
+  "projectType": "library",
+  "tags": ["brand:afterlight", "type:tokens"],
+  "// targets": "to see all targets run: nx show project afterlight-tokens --web",
+  "targets": {}
+}

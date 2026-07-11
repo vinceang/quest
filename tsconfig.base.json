@@ -1,0 +1,49 @@
+{
+  "compileOnSave": false,
+  "compilerOptions": {
+    "rootDir": ".",
+    "sourceMap": true,
+    "declaration": false,
+    "moduleResolution": "node",
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "importHelpers": true,
+    "target": "es2015",
+    "module": "esnext",
+    "lib": ["es2020", "dom"],
+    "skipLibCheck": true,
+    "skipDefaultLibCheck": true,
+    "paths": {
+      "@quest/morrow-shell": ["./libs/morrow/shell/src/index.ts"],
+      "@quest/morrow-feature-home": ["./libs/morrow/feature-home/src/index.ts"],
+      "@quest/morrow-ui": ["./libs/morrow/ui/src/index.ts"],
+      "@quest/fieldwork-shell": ["./libs/fieldwork/shell/src/index.ts"],
+      "@quest/fieldwork-feature-home": [
+        "./libs/fieldwork/feature-home/src/index.ts"
+      ],
+      "@quest/fieldwork-ui": ["./libs/fieldwork/ui/src/index.ts"],
+      "@quest/fieldwork-visualization": [
+        "./libs/fieldwork/visualization/src/index.ts"
+      ],
+      "@quest/afterlight-shell": ["./libs/afterlight/shell/src/index.ts"],
+      "@quest/afterlight-feature-home": [
+        "./libs/afterlight/feature-home/src/index.ts"
+      ],
+      "@quest/afterlight-ui": ["./libs/afterlight/ui/src/index.ts"],
+      "@quest/afterlight-program": ["./libs/afterlight/program/src/index.ts"],
+      "@quest/morrow-tokens": ["./libs/morrow/tokens/src/index.ts"],
+      "@quest/morrow-content": ["./libs/morrow/content/src/index.ts"],
+      "@quest/fieldwork-tokens": ["./libs/fieldwork/tokens/src/index.ts"],
+      "@quest/fieldwork-content": ["./libs/fieldwork/content/src/index.ts"],
+      "@quest/afterlight-tokens": ["./libs/afterlight/tokens/src/index.ts"],
+      "@quest/afterlight-content": ["./libs/afterlight/content/src/index.ts"],
+      "@quest/shared-accessibility": [
+        "./libs/shared/accessibility/src/index.ts"
+      ],
+      "@quest/shared-motion": ["./libs/shared/motion/src/index.ts"],
+      "@quest/shared-testing": ["./libs/shared/testing/src/index.ts"],
+      "@quest/shared-utilities": ["./libs/shared/utilities/src/index.ts"]
+    }
+  },
+  "exclude": ["node_modules", "tmp"]
+}

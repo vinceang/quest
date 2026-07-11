@@ -1,0 +1,51 @@
+/* Foundation placeholder tokens: revise during Portfolio Hub art direction. */
+:root {
+  --color-background: #f4f2ed;
+  --color-foreground: #191919;
+  --color-accent: #3157d5;
+  --font-family-body: system-ui, sans-serif;
+  --font-family-display: Georgia, serif;
+  --space-1: calc(1rem * 0.25);
+  --space-2: calc(1rem * 0.5);
+  --space-4: 1rem;
+  --size-control: 2.75rem;
+  --border-width: 1px;
+  --radius-default: 0.25rem;
+  --elevation-raised: 0 1rem 3rem rgb(0 0 0 / 0.18);
+  --layer-base: 0;
+  --layer-skip-link: 100;
+  --motion-duration-enter: 240ms;
+  --motion-easing-standard: ease-out;
+  --layout-content-max: 72rem;
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  min-height: 100%;
+  color: var(--color-foreground);
+  background: var(--color-background);
+  font-family: var(--font-family-body);
+}
+body {
+  min-height: 100%;
+  margin: 0;
+}
+h1 {
+  font-family: var(--font-family-display);
+  font-size: clamp(3rem, 10vw, 8rem);
+  line-height: 0.9;
+}
+:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 4px;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}

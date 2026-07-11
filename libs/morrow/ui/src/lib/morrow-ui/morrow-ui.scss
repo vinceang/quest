@@ -1,0 +1,13 @@
+button {
+  min-height: var(--size-control);
+  padding-inline: var(--space-4);
+  color: var(--color-foreground);
+  background: var(--color-background);
+  border: var(--border-width) solid var(--color-accent);
+  border-radius: var(--radius-default);
+  font: inherit;
+}
+button:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 3px;
+}

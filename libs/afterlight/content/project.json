@@ -1,0 +1,9 @@
+{
+  "name": "afterlight-content",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "libs/afterlight/content/src",
+  "projectType": "library",
+  "tags": ["brand:afterlight", "type:feature"],
+  "// targets": "to see all targets run: nx show project afterlight-content --web",
+  "targets": {}
+}

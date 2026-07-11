@@ -1,0 +1,20 @@
+/* FOUNDATION PLACEHOLDERS — intentionally brand-local and expected to change. */
+:root {
+  --color-background: #eef0e8;
+  --color-foreground: #15251d;
+  --color-accent: #2f6b52;
+  --font-family-body: Arial, sans-serif;
+  --font-family-display: 'Arial Narrow', sans-serif;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-4: 1rem;
+  --size-control: 2.875rem;
+  --border-width: 1px;
+  --radius-default: 0.5rem;
+  --elevation-raised: 0 0.75rem 2rem rgb(21 37 29 / 0.16);
+  --layer-base: 0;
+  --layer-skip-link: 200;
+  --motion-duration-enter: 280ms;
+  --motion-easing-standard: cubic-bezier(0.25, 0.1, 0.25, 1);
+  --layout-content-max: 82rem;
+}
