@@ -1,25 +1,5 @@
 @use '../../../libs/fieldwork/tokens/src/lib/foundation';
 
-/* Application-level foundation defaults; brand tokens above are the source of truth. */
-:root {
-  --color-background: #eef0e8;
-  --color-foreground: #15251d;
-  --color-accent: #2f6b52;
-  --font-family-body: system-ui, sans-serif;
-  --font-family-display: Georgia, serif;
-  --space-1: calc(1rem * 0.25);
-  --space-2: calc(1rem * 0.5);
-  --space-4: 1rem;
-  --size-control: 2.75rem;
-  --border-width: 1px;
-  --radius-default: 0.5rem;
-  --elevation-raised: 0 1rem 3rem rgb(0 0 0 / 0.18);
-  --layer-base: 0;
-  --layer-skip-link: 100;
-  --motion-duration-enter: 280ms;
-  --motion-easing-standard: cubic-bezier(0.25, 0.1, 0.25, 1);
-  --layout-content-max: 82rem;
-}
 * {
   box-sizing: border-box;
 }
@@ -28,26 +8,36 @@ html {
   color: var(--color-foreground);
   background: var(--color-background);
   font-family: var(--font-family-body);
+  scroll-behavior: smooth;
 }
 body {
   min-height: 100%;
   margin: 0;
 }
-h1 {
-  font-family: var(--font-family-display);
-  font-size: clamp(3rem, 10vw, 8rem);
-  line-height: 0.9;
+button,
+a {
+  font: inherit;
+}
+a {
+  color: inherit;
+}
+::selection {
+  color: var(--fw-ink);
+  background: var(--fw-signal);
 }
 :focus-visible {
-  outline: 3px solid var(--color-accent);
+  outline: 3px solid var(--fw-cobalt);
   outline-offset: 4px;
 }
 @media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
   *,
   *::before,
   *::after {
-    scroll-behavior: auto !important;
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
   }
 }

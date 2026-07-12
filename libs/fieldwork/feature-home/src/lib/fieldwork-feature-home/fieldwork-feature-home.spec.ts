@@ -18,4 +18,16 @@ describe('FieldworkFeatureHome', () => {
   it('should create', () => {
     expect(component).toBeTruthy();
   });
+
+  it('presents the prototype thesis and interactive evidence field', () => {
+    const root = fixture.nativeElement as HTMLElement;
+
+    expect(root.querySelector('h1')?.textContent?.replace(/\s/g, '')).toContain(
+      'Buildingsleaveevidence.',
+    );
+    expect(root.querySelector('lib-fieldwork-visualization')).toBeTruthy();
+    expect(root.querySelector('.prototype-note')?.textContent).toContain(
+      'not the complete marketing site',
+    );
+  });
 });

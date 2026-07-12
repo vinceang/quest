@@ -1,1 +1,103 @@
-<p>FieldworkFeatureHome works!</p>
+<article [class.is-loaded]="loaded()">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero__meta">
+      <p>Platform for spatial evidence</p>
+      <p>Observe / Compare / Decide</p>
+    </div>
+    <h1 id="hero-title">
+      <span class="hero__line hero__line--one">Buildings</span>
+      <span class="hero__line hero__line--two">leave</span>
+      <span class="hero__line hero__line--three">evidence.</span>
+    </h1>
+    <div class="hero__statement">
+      <span class="coordinate" aria-hidden="true"
+        >40.6892° N<br />74.0445° W</span
+      >
+      <p>
+        Fieldwork reveals how people actually use space—before the next plan
+        gets drawn.
+      </p>
+      <a href="#evidence"
+        >Enter the evidence field <span aria-hidden="true">↓</span></a
+      >
+    </div>
+    <div class="hero__orbit" aria-hidden="true">
+      <span>Occupancy</span><span>Movement</span><span>Context</span>
+    </div>
+    <div class="hero__stamp" aria-hidden="true">FW<br />24</div>
+  </section>
+
+  <section class="manifesto" id="method" aria-labelledby="manifesto-title">
+    <p class="manifesto__label">The gap in the plan</p>
+    <h2 id="manifesto-title">
+      A floor plan shows <em>where</em>.<br />
+      We show <span>what happened there.</span>
+    </h2>
+    <div class="manifesto__note">
+      <span>01 / Evidence, not instinct</span>
+      <p>
+        Movement traces, field notes, interviews, photographs, and team
+        annotations become one living account of place.
+      </p>
+    </div>
+  </section>
+
+  <div id="evidence">
+    <lib-fieldwork-visualization />
+  </div>
+
+  <section class="observations" aria-labelledby="observations-title">
+    <div class="observations__heading">
+      <p>Three signals / one spatial story</p>
+      <h2 id="observations-title">Read the room.</h2>
+    </div>
+
+    <article class="observation observation--movement">
+      <div class="observation__visual" aria-hidden="true">
+        <span class="ghost ghost--one"></span>
+        <span class="ghost ghost--two"></span>
+        <span class="ghost ghost--three"></span>
+        <p>14:32:08<br />East corridor</p>
+      </div>
+      <div class="observation__copy">
+        <span>Movement</span>
+        <h3>Desire lines ignore the drawing.</h3>
+        <p>
+          Trace the routes people choose, the routes they avoid, and the
+          thresholds that quietly reshape every day.
+        </p>
+      </div>
+    </article>
+
+    <article class="observation observation--context">
+      <div class="observation__visual" aria-hidden="true">
+        <div class="context-ring"></div>
+        <p>72 observations<br />6 research voices</p>
+      </div>
+      <div class="observation__copy">
+        <span>Context</span>
+        <h3>Numbers need witnesses.</h3>
+        <p>
+          Connect each pattern to photographs, interview fragments, and the
+          people who know the place from inside.
+        </p>
+      </div>
+    </article>
+
+    <aside class="prototype-note">
+      <p>Prototype boundary</p>
+      <p>
+        This study tests Fieldwork’s visual grammar, spatial canvas, responsive
+        crop, and interaction language—not the complete marketing site.
+      </p>
+    </aside>
+  </section>
+
+  <section class="closing" aria-labelledby="closing-title">
+    <p>Make the invisible discussable.</p>
+    <h2 id="closing-title">See space<br />before changing it.</h2>
+    <a href="mailto:studio@fieldwork.example"
+      >Start a field study <span aria-hidden="true">↗</span></a
+    >
+  </section>
+</article>
