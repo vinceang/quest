@@ -1,0 +1,43 @@
+@use '../../../libs/fieldwork/tokens/src/lib/foundation';
+
+* {
+  box-sizing: border-box;
+}
+html {
+  min-height: 100%;
+  color: var(--color-foreground);
+  background: var(--color-background);
+  font-family: var(--font-family-body);
+  scroll-behavior: smooth;
+}
+body {
+  min-height: 100%;
+  margin: 0;
+}
+button,
+a {
+  font: inherit;
+}
+a {
+  color: inherit;
+}
+::selection {
+  color: var(--fw-ink);
+  background: var(--fw-signal);
+}
+:focus-visible {
+  outline: 3px solid var(--fw-cobalt);
+  outline-offset: 4px;
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

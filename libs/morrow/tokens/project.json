@@ -1,0 +1,9 @@
+{
+  "name": "morrow-tokens",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "libs/morrow/tokens/src",
+  "projectType": "library",
+  "tags": ["brand:morrow", "type:tokens"],
+  "// targets": "to see all targets run: nx show project morrow-tokens --web",
+  "targets": {}
+}

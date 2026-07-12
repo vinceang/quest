@@ -1,0 +1,9 @@
+{
+  "name": "morrow-content",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "libs/morrow/content/src",
+  "projectType": "library",
+  "tags": ["brand:morrow", "type:feature"],
+  "// targets": "to see all targets run: nx show project morrow-content --web",
+  "targets": {}
+}

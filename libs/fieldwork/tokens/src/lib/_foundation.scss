@@ -1,0 +1,41 @@
+/* FIELDWORK ART-DIRECTION PROTOTYPE — brand-local and intentionally revisable. */
+:root {
+  --fw-black: #090b0d;
+  --fw-white: #f6f8f2;
+  --fw-survey: #1848ff;
+  --fw-survey-dark: #0824a8;
+  --fw-sky: #9ed8ff;
+  --fw-infrared: #ff4b36;
+  --fw-laser: #d7ff00;
+  --fw-grid: rgb(246 248 242 / 0.24);
+  --fw-grid-dark: rgb(9 11 13 / 0.22);
+  --color-background: var(--fw-white);
+  --color-foreground: var(--fw-black);
+  --color-accent: var(--fw-survey);
+  --font-family-body: 'Arial Narrow', 'Helvetica Neue', Arial, sans-serif;
+  --font-family-display: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  --font-family-mono: 'SFMono-Regular', Consolas, monospace;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-24: 6rem;
+  --size-control: 2.75rem;
+  --border-width: 1px;
+  --radius-default: 0;
+  --elevation-raised: 0 2rem 8rem rgb(9 11 13 / 0.32);
+  --layer-base: 0;
+  --layer-navigation: 20;
+  --layer-annotation: 30;
+  --layer-skip-link: 100;
+  --motion-duration-fast: 180ms;
+  --motion-duration-enter: 850ms;
+  --motion-duration-drift: 12s;
+  --motion-easing-standard: cubic-bezier(0.16, 1, 0.3, 1);
+  --layout-content-max: 112rem;
+  --layout-gutter: clamp(1rem, 2.4vw, 2.75rem);
+}

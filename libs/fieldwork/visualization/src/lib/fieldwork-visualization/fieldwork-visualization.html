@@ -1,0 +1,86 @@
+<section class="scanner" aria-labelledby="scanner-title">
+  <div class="scanner__bar">
+    <p id="scanner-title">Live evidence field / Brooklyn studio 04</p>
+    <div class="mode-switch" aria-label="Evidence layer">
+      @for (mode of modes; track mode) {
+      <button
+        type="button"
+        [class.is-active]="activeMode() === mode"
+        [attr.aria-pressed]="activeMode() === mode"
+        (click)="setMode(mode)"
+      >
+        {{ mode }}
+      </button>
+      }
+    </div>
+  </div>
+
+  <div
+    class="scanner__field"
+    [class]="'scanner__field mode-' + activeMode().toLowerCase()"
+    [style.--lens-x.%]="lens().x"
+    [style.--lens-y.%]="lens().y"
+    (pointermove)="trackPointer($event)"
+  >
+    <p class="axis axis--x" aria-hidden="true">0 04 08 12 16 20 24 M</p>
+    <p class="axis axis--y" aria-hidden="true">N 40° 41′ 21″</p>
+    <svg
+      class="plan"
+      viewBox="0 0 1000 690"
+      role="img"
+      aria-label="Interactive floor plan showing observed movement patterns"
+    >
+      <g class="plan__walls">
+        <path
+          d="M84 90H887V590H84Z M84 230H350V90 M350 230H540V90 M540 90V350H887 M540 350H700V590 M350 230V470H84 M350 470H540 M700 350V470H887"
+        />
+        <path d="M110 260h184v166H110z M584 386h74v160h-74z" />
+      </g>
+      <g class="plan__furniture">
+        <rect x="418" y="164" width="210" height="54" />
+        <circle cx="449" cy="263" r="18" />
+        <circle cx="514" cy="263" r="18" />
+        <circle cx="579" cy="263" r="18" />
+        <path d="M742 132h104v72H742z M743 501h91 M743 524h91 M743 547h91" />
+      </g>
+      <g class="flows">
+        <path
+          d="M65 381C226 378 264 330 392 337s142 116 272 86 126-135 247-151"
+        />
+        <path
+          d="M116 569c80-123 174-81 286-133s150-92 274-61 136 114 236 112"
+        />
+        <path d="M187 117c53 101 113 143 229 156s211-42 355 12" />
+      </g>
+      <g class="heat">
+        <circle cx="220" cy="414" r="110" />
+        <circle cx="560" cy="230" r="145" />
+        <circle cx="750" cy="492" r="95" />
+      </g>
+    </svg>
+
+    <div class="lens" aria-hidden="true"></div>
+    <div class="scan-line" aria-hidden="true"></div>
+
+    @for (marker of markers; track marker.id) {
+    <button
+      type="button"
+      class="marker"
+      [class.is-selected]="selectedId() === marker.id"
+      [style.left.%]="marker.x"
+      [style.top.%]="marker.y"
+      [attr.aria-label]="marker.label + ': ' + marker.value"
+      (click)="selectMarker(marker.id)"
+    >
+      <span>{{ marker.id }}</span>
+    </button>
+    }
+
+    <aside class="reading" aria-live="polite">
+      <span class="reading__id">{{ selected().id }}</span>
+      <p>{{ selected().label }}</p>
+      <strong>{{ selected().value }}</strong>
+      <small>{{ selected().note }}</small>
+    </aside>
+  </div>
+</section>

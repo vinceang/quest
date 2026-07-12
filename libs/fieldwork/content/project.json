@@ -1,0 +1,9 @@
+{
+  "name": "fieldwork-content",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "libs/fieldwork/content/src",
+  "projectType": "library",
+  "tags": ["brand:fieldwork", "type:feature"],
+  "// targets": "to see all targets run: nx show project fieldwork-content --web",
+  "targets": {}
+}
